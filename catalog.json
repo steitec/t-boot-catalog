@@ -66,6 +66,17 @@
       "url": "https://github.com/steitec/t-boot-catalog/releases/download/meshtastic-text-2.8.3/firmware-t-deck-2.8.3.65961e2.bin",
       "sha256": "d80b68f7569836d49e8887b911f443ef19c205f0f9e019b5d8bc53bada042e12",
       "changelog": "Upstream release v2.8.3.65961e2"
+    },
+    {
+      "id": "bruce",
+      "name": "Bruce",
+      "category": "Tools",
+      "description": "Multi-tool for WiFi, BLE, IR, RF and more.",
+      "version": "1.17",
+      "size": 4644960,
+      "url": "https://github.com/pr3y/Bruce/releases/download/1.17/Bruce-lilygo-t-deck.bin",
+      "sha256": "0f380e5659289843ef7c560617d6a4e69ff7624d6ed2c982522d3aad80888b4b",
+      "changelog": "Upstream release 1.17"
     }
   ]
 }
