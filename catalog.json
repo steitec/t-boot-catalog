@@ -35,6 +35,17 @@
       "changelog": "Upstream release repeater-v1.19.0"
     },
     {
+      "id": "saitama",
+      "name": "Saitama",
+      "category": "MeshCore",
+      "description": "Standalone MeshCore messenger with keyboard UI. Built for the T-Deck Plus.",
+      "version": "1.6.6",
+      "size": 2729312,
+      "url": "https://github.com/868meshbot/Saitama/releases/download/v1.6.6/saitama-t-deck-plus-1.6.6.bin",
+      "sha256": "83f959ccf3f1cf97ec108650940eeb871d00c04237801797b62a85d17823d767",
+      "changelog": "Upstream release v1.6.6"
+    },
+    {
       "id": "meshtastic-mui",
       "name": "Meshtastic (MUI)",
       "category": "Meshtastic",
