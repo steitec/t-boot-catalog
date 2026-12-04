@@ -2,6 +2,17 @@
   "version": 1,
   "firmwares": [
     {
+      "id": "meshcore-companion-ble",
+      "name": "MeshCore Companion (BLE)",
+      "category": "MeshCore",
+      "description": "MeshCore radio for the MeshCore phone app over Bluetooth.",
+      "version": "1.19.0",
+      "size": 1261616,
+      "url": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/LilyGo_TDeck_companion_radio_ble-v1.19.0-a292187.bin",
+      "sha256": "fe94358503a3ebcf9bbba0529ff00861aca1e0edbf451cafb59ee79242e4ce6b",
+      "changelog": "Upstream release companion-v1.19.0"
+    },
+    {
       "id": "meshtastic-mui",
       "name": "Meshtastic (MUI)",
       "category": "Meshtastic",
