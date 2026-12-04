@@ -14,6 +14,12 @@ T-Boot checks every download against the `sha256` in the catalog and discards it
 The images are unmodified builds of third-party projects and keep their original licenses.
 Each release names the project, its license and where its source code is.
 
-| Firmware | License | Source |
-|---|---|---|
-| Meshtastic | GPL-3.0 | https://github.com/meshtastic/firmware |
+| Firmware | License | Hosted | Source |
+|---|---|---|---|
+| Meshtastic (MUI, text UI) | GPL-3.0 | here | https://github.com/meshtastic/firmware |
+| RNode | GPL-3.0 | here | https://github.com/markqvist/RNode_Firmware |
+| MeshCore Companion, Repeater | MIT | upstream | https://github.com/meshcore-dev/MeshCore |
+| Saitama | GPL-3.0 | upstream | https://github.com/868meshbot/Saitama |
+| Bruce | AGPL-3.0 | upstream | https://github.com/pr3y/Bruce |
+
+"Upstream" entries point straight at the release assets of the original project.
