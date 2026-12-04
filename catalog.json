@@ -68,6 +68,17 @@
       "changelog": "Upstream release v2.8.3.65961e2"
     },
     {
+      "id": "rnode",
+      "name": "RNode",
+      "category": "Reticulum",
+      "description": "Reticulum LoRa modem (RNode) with status display.",
+      "version": "1.86",
+      "size": 1346880,
+      "url": "https://github.com/steitec/t-boot-catalog/releases/download/rnode-1.86/rnode_firmware_tdeck.bin",
+      "sha256": "c72a31c775b6a62af1f859e32e61d5130e1fbac3662ba1e6cd2c1dbc6c9e9a1f",
+      "changelog": "Upstream release 1.86"
+    },
+    {
       "id": "bruce",
       "name": "Bruce",
       "category": "Tools",
