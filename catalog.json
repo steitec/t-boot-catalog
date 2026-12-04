@@ -99,6 +99,17 @@
       "url": "https://github.com/pr3y/Bruce/releases/download/1.17/Bruce-lilygo-t-deck.bin",
       "sha256": "0f380e5659289843ef7c560617d6a4e69ff7624d6ed2c982522d3aad80888b4b",
       "changelog": "Upstream release 1.17"
+    },
+    {
+      "id": "t-64",
+      "name": "t-64 (C64 Emulator)",
+      "category": "Tools",
+      "description": "Commodore 64 emulator: keyboard, trackball joystick, .d64 games from /c64/ on the SD card, sound.",
+      "version": "0.1.0",
+      "size": 887040,
+      "url": "https://github.com/steitec/t-64/releases/download/v0.1.0/t-64-v0.1.0-app.bin",
+      "sha256": "47d2c55f460cd28d7d2edfeded301e3fa8df00e60d5b44c0f8f26e3d100c7580",
+      "changelog": "First release."
     }
   ]
 }
