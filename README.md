@@ -21,5 +21,6 @@ Each release names the project, its license and where its source code is.
 | MeshCore Companion, Repeater | MIT | upstream | https://github.com/meshcore-dev/MeshCore |
 | Saitama | GPL-3.0 | upstream | https://github.com/868meshbot/Saitama |
 | Bruce | AGPL-3.0 | upstream | https://github.com/pr3y/Bruce |
+| CAIRN | none published (binary-only) | upstream | https://github.com/cvhviz/CAIRN |
 
 "Upstream" entries point straight at the release assets of the original project.
