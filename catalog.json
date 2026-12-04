@@ -24,6 +24,17 @@
       "changelog": "Upstream release companion-v1.19.0"
     },
     {
+      "id": "meshcore-repeater",
+      "name": "MeshCore Repeater",
+      "category": "MeshCore",
+      "description": "Turns the T-Deck into a MeshCore repeater.",
+      "version": "1.19.0",
+      "size": 1143952,
+      "url": "https://github.com/meshcore-dev/MeshCore/releases/download/repeater-v1.19.0/LilyGo_TDeck_repeater-v1.19.0-a292187.bin",
+      "sha256": "17986c0ab1ef6c6416bca1ba801c3d40d0f4e4131f4c65d0dc37b5d465f41f52",
+      "changelog": "Upstream release repeater-v1.19.0"
+    },
+    {
       "id": "meshtastic-mui",
       "name": "Meshtastic (MUI)",
       "category": "Meshtastic",
