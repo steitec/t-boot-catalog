@@ -1,4 +1,16 @@
 {
   "version": 1,
-  "firmwares": []
+  "firmwares": [
+    {
+      "id": "meshtastic-mui",
+      "name": "Meshtastic (MUI)",
+      "category": "Meshtastic",
+      "description": "Off-grid LoRa mesh messenger with touch UI.",
+      "version": "2.8.3",
+      "size": 4044064,
+      "url": "https://github.com/steitec/t-boot-catalog/releases/download/meshtastic-mui-2.8.3/firmware-t-deck-tft-2.8.3.65961e2.bin",
+      "sha256": "6c2bd340586c7dd75f86dc5ca63956457fecd8f154a589a2b593a5d5dce47415",
+      "changelog": "Upstream release v2.8.3.65961e2"
+    }
+  ]
 }
