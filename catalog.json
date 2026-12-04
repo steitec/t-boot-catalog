@@ -2,6 +2,17 @@
   "version": 1,
   "firmwares": [
     {
+      "id": "cairn",
+      "name": "CAIRN",
+      "category": "MeshCore",
+      "description": "MeshCore companion with touch UI, works with the MeshCore apps. Built for the T-Deck Plus.",
+      "version": "140",
+      "size": 4434464,
+      "url": "https://github.com/cvhviz/CAIRN/releases/download/cairn-v140/MeshCore-TDeckPlus-Cairn140-2026-11-27-update.bin",
+      "sha256": "771ed0c7d6702a938e5993fcc7789184cd0ada14830b947fce0c7d3bc3edce52",
+      "changelog": "Upstream release cairn-v140"
+    },
+    {
       "id": "meshcore-companion-ble",
       "name": "MeshCore Companion (BLE)",
       "category": "MeshCore",
