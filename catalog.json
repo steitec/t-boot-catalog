@@ -13,6 +13,17 @@
       "changelog": "Upstream release companion-v1.19.0"
     },
     {
+      "id": "meshcore-companion-usb",
+      "name": "MeshCore Companion (USB)",
+      "category": "MeshCore",
+      "description": "MeshCore radio for the MeshCore app over USB serial.",
+      "version": "1.19.0",
+      "size": 658064,
+      "url": "https://github.com/meshcore-dev/MeshCore/releases/download/companion-v1.19.0/LilyGo_TDeck_companion_radio_usb-v1.19.0-a292187.bin",
+      "sha256": "08a2780d01844ea934c3f1241664bdb46a8e003c8b82312c4d3bf7206f951834",
+      "changelog": "Upstream release companion-v1.19.0"
+    },
+    {
       "id": "meshtastic-mui",
       "name": "Meshtastic (MUI)",
       "category": "Meshtastic",
