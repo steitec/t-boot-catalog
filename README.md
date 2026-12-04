@@ -11,7 +11,8 @@ T-Boot checks every download against the `sha256` in the catalog and discards it
 
 ## Licenses
 
-The images are unmodified builds of third-party projects and keep their original licenses.
+The catalog itself (`catalog.json`, this README) is MIT licensed, see `LICENSE`. This does not cover the
+firmware images: they are unmodified builds of third-party projects and keep their original licenses.
 Each release names the project, its license and where its source code is.
 
 | Firmware | License | Hosted | Source |
