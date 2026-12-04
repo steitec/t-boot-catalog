@@ -11,6 +11,17 @@
       "url": "https://github.com/steitec/t-boot-catalog/releases/download/meshtastic-mui-2.8.3/firmware-t-deck-tft-2.8.3.65961e2.bin",
       "sha256": "6c2bd340586c7dd75f86dc5ca63956457fecd8f154a589a2b593a5d5dce47415",
       "changelog": "Upstream release v2.8.3.65961e2"
+    },
+    {
+      "id": "meshtastic-text",
+      "name": "Meshtastic (text UI)",
+      "category": "Meshtastic",
+      "description": "Off-grid LoRa mesh messenger, classic text screens.",
+      "version": "2.8.3",
+      "size": 2433872,
+      "url": "https://github.com/steitec/t-boot-catalog/releases/download/meshtastic-text-2.8.3/firmware-t-deck-2.8.3.65961e2.bin",
+      "sha256": "d80b68f7569836d49e8887b911f443ef19c205f0f9e019b5d8bc53bada042e12",
+      "changelog": "Upstream release v2.8.3.65961e2"
     }
   ]
 }
