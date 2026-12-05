@@ -90,6 +90,17 @@
       "changelog": "First main release after the 0.1.x betas."
     },
     {
+      "id": "wadamesh",
+      "name": "Wadamesh",
+      "category": "MeshCore",
+      "description": "MeshCore messenger with touch UI, maps from SD card or WiFi, and Lua apps.",
+      "version": "beta_109",
+      "size": 3913664,
+      "url": "https://github.com/ALLFATHER-BV/wadamesh/releases/download/beta_109/wadamesh-tdeck.bin",
+      "sha256": "6d256395091ccdbac9f537c88df3117a2b65279bd5e6ec61dfdc3965eb3d0e3b",
+      "changelog": "Web console approved on the device, unread/unreplied chat filters, spell suggestions, exFAT SD cards, new Store apps."
+    },
+    {
       "id": "meshtastic-mui",
       "name": "Meshtastic (MUI)",
       "category": "Meshtastic",
