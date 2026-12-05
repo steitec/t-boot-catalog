@@ -13,6 +13,17 @@
       "changelog": "Upstream release cairn-v140"
     },
     {
+      "id": "mclite",
+      "name": "MCLite",
+      "category": "MeshCore",
+      "description": "Lightweight MeshCore messenger, set up with one config.json on the SD card. Built for the T-Deck Plus.",
+      "version": "0.4.6",
+      "size": 2749296,
+      "url": "https://github.com/laserir/MCLite/releases/download/v0.4.6/mclite-v0.4.6.bin",
+      "sha256": "afe6f5641b2f15eabc4d173bfbcb7e8e719432a0bd6ca3562cb1d06e3544ac55",
+      "changelog": "Cyrillic and accented letters display, more SD cards work, companion mode stays on after an app reboot."
+    },
+    {
       "id": "meshcore-companion-ble",
       "name": "MeshCore Companion (BLE)",
       "category": "MeshCore",
