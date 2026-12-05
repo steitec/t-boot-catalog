@@ -105,11 +105,11 @@
       "name": "t-64 (C64 Emulator)",
       "category": "Tools",
       "description": "Commodore 64 emulator: keyboard, trackball joystick, .d64 games from /c64/ on the SD card, sound.",
-      "version": "0.1.1",
-      "size": 887504,
-      "url": "https://github.com/steitec/t-64/releases/download/v0.1.1/t-64-v0.1.1-app.bin",
-      "sha256": "c68954762ae82ea3e76d9f5e79ee51235af95aafc1bb9b1a3950835931e90711",
-      "changelog": "Screenshots over USB, lighter menu header."
+      "version": "0.1.2",
+      "size": 887456,
+      "url": "https://github.com/steitec/t-64/releases/download/v0.1.2/t-64-v0.1.2-app.bin",
+      "sha256": "42e62b6479dcfef426c1209451dd7ccabb793c793b4229a4b4ba3849427649af",
+      "changelog": "English menu and messages."
     }
   ]
 }
