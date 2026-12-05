@@ -154,6 +154,17 @@
       "url": "https://github.com/steitec/t-64/releases/download/v0.1.2/t-64-v0.1.2-app.bin",
       "sha256": "42e62b6479dcfef426c1209451dd7ccabb793c793b4229a4b4ba3849427649af",
       "changelog": "English menu and messages."
+    },
+    {
+      "id": "t-ssh",
+      "name": "t-SSH (SSH Terminal)",
+      "category": "Tools",
+      "description": "SSH client like JuiceSSH: saved connections with favorites, special key bar, xterm-256color, six font sizes.",
+      "version": "0.1.0",
+      "size": 1498512,
+      "url": "https://github.com/steitec/t-ssh/releases/download/v0.1.0/t-ssh-v0.1.0-app.bin",
+      "sha256": "5588d6f0c994d8ed0facd670a36f136b22caa3d25fa94d50a4a450d9b39f0685",
+      "changelog": "First release."
     }
   ]
 }
