@@ -57,6 +57,17 @@
       "changelog": "Upstream release repeater-v1.19.0"
     },
     {
+      "id": "meshcoreterm",
+      "name": "MeshCoreTerm",
+      "category": "MeshCore",
+      "description": "Retro terminal-style MeshCore messenger with offline maps and a WebUI. Built for the T-Deck Plus.",
+      "version": "0.9.16",
+      "size": 3320320,
+      "url": "https://github.com/dabeani/meshcoreterm/releases/download/v0.9.16/firmware_tdeckplus_v0.9.16.bin",
+      "sha256": "3986329a52e696cc76e5f67da3e9aa987e5818a6e9ef4b5f1c1c5095c1051a88",
+      "changelog": "SD card check, one Save button per WebUI settings page, device names on the map."
+    },
+    {
       "id": "saitama",
       "name": "Saitama",
       "category": "MeshCore",
