@@ -68,6 +68,17 @@
       "changelog": "Upstream release v1.6.6"
     },
     {
+      "id": "sigurdos",
+      "name": "SigurdOS",
+      "category": "MeshCore",
+      "description": "Standalone MeshCore messenger with a touch launcher UI (beta).",
+      "version": "1.0.0",
+      "size": 2808624,
+      "url": "https://github.com/hermes-gadget/SigurdOS-tdeck/releases/download/main-1.0.0/sigurdos-tdeck-firmware.bin",
+      "sha256": "7b49aee354f5bb98aebc284e5af909038a2da5ca879eeba764c9bbee0500ab78",
+      "changelog": "First main release after the 0.1.x betas."
+    },
+    {
       "id": "meshtastic-mui",
       "name": "Meshtastic (MUI)",
       "category": "Meshtastic",
