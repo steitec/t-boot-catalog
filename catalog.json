@@ -160,11 +160,11 @@
       "name": "t-SSH (SSH Terminal)",
       "category": "Tools",
       "description": "SSH client like JuiceSSH: saved connections with favorites, special key bar, xterm-256color, six font sizes.",
-      "version": "0.1.0",
-      "size": 1498512,
-      "url": "https://github.com/steitec/t-ssh/releases/download/v0.1.0/t-ssh-v0.1.0-app.bin",
-      "sha256": "5588d6f0c994d8ed0facd670a36f136b22caa3d25fa94d50a4a450d9b39f0685",
-      "changelog": "First release."
+      "version": "0.1.1",
+      "size": 1508096,
+      "url": "https://github.com/steitec/t-ssh/releases/download/v0.1.1/t-ssh-v0.1.1-app.bin",
+      "sha256": "2285c898aba5d33d35ddb529ae114c28ddaee62540f87d6b03965656e251b5fe",
+      "changelog": "Fix: a long press on a connection no longer presses Connect in its menu. USB screenshots, wiki."
     }
   ]
 }
