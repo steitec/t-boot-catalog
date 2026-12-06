@@ -149,11 +149,11 @@
       "name": "t-64 (C64 Emulator)",
       "category": "Tools",
       "description": "Commodore 64 emulator: keyboard, trackball joystick, .d64 games and .crt cartridges from /c64/ on the SD card, sound.",
-      "version": "0.2.0",
-      "size": 901216,
-      "url": "https://github.com/steitec/t-64/releases/download/v0.2.0/t-64-v0.2.0-app.bin",
-      "sha256": "f75e2218bb86b1dbb8825b0a7feee2d04363109b642e3a9baa1e1ebfb69c4960",
-      "changelog": "Cartridges (.crt) with EasyFlash saves, trackball acceleration, sprite fix (Zak McKracken)."
+      "version": "0.2.1",
+      "size": 902048,
+      "url": "https://github.com/steitec/t-64/releases/download/v0.2.1/t-64-v0.2.1-app.bin",
+      "sha256": "96bd3c6f2554589c9635b438bde9d1d601e2df36473b65fc229a63335368ec37",
+      "changelog": "Fire key: Space or A can be joystick fire (menu)."
     },
     {
       "id": "t-ssh",
