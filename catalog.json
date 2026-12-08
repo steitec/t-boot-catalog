@@ -148,12 +148,12 @@
       "id": "t-64",
       "name": "t-64 (C64 Emulator)",
       "category": "Tools",
-      "description": "Commodore 64 emulator: keyboard, trackball joystick, .d64 games and .crt cartridges from /c64/ on the SD card, sound.",
-      "version": "0.2.1",
-      "size": 902048,
-      "url": "https://github.com/steitec/t-64/releases/download/v0.2.1/t-64-v0.2.1-app.bin",
-      "sha256": "96bd3c6f2554589c9635b438bde9d1d601e2df36473b65fc229a63335368ec37",
-      "changelog": "Fire key: Space or A can be joystick fire (menu)."
+      "description": "Commodore 64 emulator: keyboard, trackball joystick, .d64 games, .crt cartridges and .t64 tapes from /c64/ on the SD card, sound.",
+      "version": "0.3.0",
+      "size": 908176,
+      "url": "https://github.com/steitec/t-64/releases/download/v0.3.0/t-64-v0.3.0-app.bin",
+      "sha256": "d838a01a9e4ac5b0ea89e9b84d774f60fc0f1a7c219726d02b41544982c72d6c",
+      "changelog": ".t64 tapes, T-Keyboard firmware support, sleep after inactivity."
     },
     {
       "id": "t-ssh",
