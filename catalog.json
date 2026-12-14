@@ -167,6 +167,17 @@
       "changelog": "Upstream release 1.17"
     },
     {
+      "id": "lilyshark",
+      "name": "Lilyshark",
+      "category": "Tools",
+      "description": "LoRa analyzer for Meshtastic, MeshCore and RNode traffic, with captures on the SD card (alpha). Starts with a US profile: choose yours first.",
+      "version": "0.1.0-alpha.7",
+      "size": 843072,
+      "url": "https://github.com/maxmoneycash/lilyshark/releases/download/v0.1.0-alpha.7/lilyshark-tdeck.bin",
+      "sha256": "19bf257d4e6bbe8b358654e2fb93448d3dc3a6ec86a7ba55867d155069a6ec1f",
+      "changelog": "Upstream release v0.1.0-alpha.7"
+    },
+    {
       "id": "t-64",
       "name": "t-64 (C64 Emulator)",
       "category": "Tools",
