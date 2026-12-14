@@ -23,6 +23,10 @@ Each release names the project, its license and where its source code is.
 | Saitama | GPL-3.0 | upstream | https://github.com/868meshbot/Saitama |
 | Bruce | AGPL-3.0 | upstream | https://github.com/pr3y/Bruce |
 | Tactility | GPL-3.0 | here (app part of the upstream image) | https://github.com/TactilityProject/Tactility |
+| Pisces Moon OS | AGPL-3.0 | upstream | https://github.com/FluidFortune/pisces-moon-os |
+| GhostESP | GPL-3.0 | here (app image from the upstream ZIP) | https://github.com/GhostESP-Revival/GhostESP |
+| Lilyshark | GPL-3.0 | upstream | https://github.com/maxmoneycash/lilyshark |
+| MeshCom | MIT | upstream | https://github.com/icssw-org/MeshCom-Firmware |
 | CAIRN | none published (binary-only) | upstream | https://github.com/cvhviz/CAIRN |
 
 "Upstream" entries point straight at the release assets of the original project.
