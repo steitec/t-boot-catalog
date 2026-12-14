@@ -137,7 +137,7 @@
       "id": "tactility",
       "name": "Tactility",
       "category": "System",
-      "description": "Operating system with touch UI, runs apps from the SD card. Built for the T-Deck Plus.",
+      "description": "Operating system with touch UI. Games and apps (Breakout, Snake, Doom and more) from its App Hub over WiFi. Built for the T-Deck Plus.",
       "version": "0.8.0",
       "size": 4314784,
       "url": "https://github.com/steitec/t-boot-catalog/releases/download/tactility-0.8.0/Tactility-lilygo-tdeck-plus-0.8.0-app.bin",
