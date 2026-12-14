@@ -134,6 +134,17 @@
       "changelog": "Upstream release 1.86"
     },
     {
+      "id": "tactility",
+      "name": "Tactility",
+      "category": "System",
+      "description": "Operating system with touch UI, runs apps from the SD card. Built for the T-Deck Plus.",
+      "version": "0.8.0",
+      "size": 4314784,
+      "url": "https://github.com/steitec/t-boot-catalog/releases/download/tactility-0.8.0/Tactility-lilygo-tdeck-plus-0.8.0-app.bin",
+      "sha256": "e8a5bd4a57fca6048e057c9ab310d969b8c4bdcc8982221d52560012ef09e34b",
+      "changelog": "Upstream release v0.8.0"
+    },
+    {
       "id": "bruce",
       "name": "Bruce",
       "category": "Tools",
