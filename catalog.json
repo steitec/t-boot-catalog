@@ -145,6 +145,17 @@
       "changelog": "Upstream release 1.86"
     },
     {
+      "id": "pisces-moon",
+      "name": "Pisces Moon OS",
+      "category": "System",
+      "description": "About 50 apps: radio tools, media, games. Logs WiFi and Bluetooth devices nearby all the time. Built for the T-Deck Plus.",
+      "version": "1.2.0",
+      "size": 1798688,
+      "url": "https://github.com/FluidFortune/pisces-moon-os/releases/download/v-1.2.0-Multi-Device/firmware-t-deck-plus.bin",
+      "sha256": "4ad1cf049f06a0961883e15aa685436ae68453f46dcd7b8cf6d4d3f68a28376a",
+      "changelog": "Upstream release v1.2.0 Multi-Device"
+    },
+    {
       "id": "tactility",
       "name": "Tactility",
       "category": "System",
