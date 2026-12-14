@@ -2,6 +2,17 @@
   "version": 1,
   "firmwares": [
     {
+      "id": "meshcom",
+      "name": "MeshCom",
+      "category": "Ham Radio",
+      "description": "Text messages and positions over LoRa for radio amateurs. Needs a call sign and a 433 MHz T-Deck Plus.",
+      "version": "4.41a",
+      "size": 2467056,
+      "url": "https://github.com/icssw-org/MeshCom-Firmware/releases/download/v4.41a/t_deck_plus.bin",
+      "sha256": "0c004651f335760840cd7b61dcd60ef88d2f314e42b988db51053b502d9356f8",
+      "changelog": "Upstream release v4.41a"
+    },
+    {
       "id": "cairn",
       "name": "CAIRN",
       "category": "MeshCore",
