@@ -178,6 +178,17 @@
       "changelog": "Upstream release 1.17"
     },
     {
+      "id": "ghostesp",
+      "name": "GhostESP",
+      "category": "Tools",
+      "description": "WiFi and Bluetooth analysis, captures for Wireshark, wardriving and apps. Only for networks you own or may test.",
+      "version": "2.2.2",
+      "size": 3896624,
+      "url": "https://github.com/steitec/t-boot-catalog/releases/download/ghostesp-2.2.2/GhostESP-LilyGo-T-Deck-2.2.2-app.bin",
+      "sha256": "b827d51a75f6f37b87598c5a51fb8ce5af35299fe88d145db0a1b74ea44b04c7",
+      "changelog": "Upstream release v2.2.2"
+    },
+    {
       "id": "lilyshark",
       "name": "Lilyshark",
       "category": "Tools",
