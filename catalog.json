@@ -215,11 +215,11 @@
       "name": "t-NES (NES Emulator)",
       "category": "Tools",
       "description": "NES emulator: keyboard as gamepad (needs the T-Keyboard firmware), .nes games from /nes/ on the SD card, battery saves and 4 save states per game, sound.",
-      "version": "0.1.1",
-      "size": 1184896,
-      "url": "https://github.com/steitec/t-nes/releases/download/v0.1.1/t-nes-v0.1.1-app.bin",
-      "sha256": "8dfdfc64c72ef9dcb3cc2bc2707fe58a588f42713fc684ded0f0f44c3da50943",
-      "changelog": "First catalog version: English screens, fixes for Super Mario Bros. 3, USB tools."
+      "version": "0.2.0",
+      "size": 1186592,
+      "url": "https://github.com/steitec/t-nes/releases/download/v0.2.0/t-nes-v0.2.0-app.bin",
+      "sha256": "9c245875efeaf56067376d01c37ce79612d191b143d5f8fc00c969ab150b2b85",
+      "changelog": "60 fps with the new setting Display: fast (default: safe, 30 fps). Picture errors? Set it back to safe."
     },
     {
       "id": "t-ssh",
