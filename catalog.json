@@ -231,6 +231,17 @@
       "url": "https://github.com/steitec/t-ssh/releases/download/v0.1.1/t-ssh-v0.1.1-app.bin",
       "sha256": "2285c898aba5d33d35ddb529ae114c28ddaee62540f87d6b03965656e251b5fe",
       "changelog": "Fix: a long press on a connection no longer presses Connect in its menu. USB screenshots, wiki."
+    },
+    {
+      "id": "t-router",
+      "name": "t-router (WiFi Router)",
+      "category": "Tools",
+      "description": "WiFi router: connects to a WiFi and opens its own for up to 8 devices. QR code, fixed IPs, port forwards, all set up on the T-Deck.",
+      "version": "0.1.0",
+      "size": 1203536,
+      "url": "https://github.com/steitec/t-router/releases/download/v0.1.0/t-router-v0.1.0-app.bin",
+      "sha256": "c2f9e43292ae301c32a7e73d840d523f8147f967afd067d40453c5acd514037d",
+      "changelog": "First version."
     }
   ]
 }
