@@ -6,22 +6,22 @@
       "name": "MeshCom",
       "category": "Ham Radio",
       "description": "Text messages and positions over LoRa for radio amateurs. Needs a call sign and a 433 MHz T-Deck Plus.",
-      "version": "4.41a",
-      "size": 2467056,
-      "url": "https://github.com/icssw-org/MeshCom-Firmware/releases/download/v4.41a/t_deck_plus.bin",
-      "sha256": "0c004651f335760840cd7b61dcd60ef88d2f314e42b988db51053b502d9356f8",
-      "changelog": "Upstream release v4.41a"
+      "version": "4.41a.12.20",
+      "size": 2548304,
+      "url": "https://github.com/icssw-org/MeshCom-Firmware/releases/download/v4.41a.12.20/t_deck_plus.bin",
+      "sha256": "75b41d1146c8d75069f99a6e9c1f5a6b42fcab9db7d08de1a79d3613afbfbdb1",
+      "changelog": "Upstream release v4.41a.12.20"
     },
     {
       "id": "cairn",
       "name": "CAIRN",
       "category": "MeshCore",
       "description": "MeshCore companion with touch UI, works with the MeshCore apps. Built for the T-Deck Plus.",
-      "version": "140",
-      "size": 4434464,
-      "url": "https://github.com/cvhviz/CAIRN/releases/download/cairn-v140/MeshCore-TDeckPlus-Cairn140-2026-11-27-update.bin",
-      "sha256": "771ed0c7d6702a938e5993fcc7789184cd0ada14830b947fce0c7d3bc3edce52",
-      "changelog": "Upstream release cairn-v140"
+      "version": "142",
+      "size": 4453984,
+      "url": "https://github.com/cvhviz/CAIRN/releases/download/cairn-v142/MeshCore-TDeckPlus-Cairn142-2026-12-11-update.bin",
+      "sha256": "77305e28e34a03b50a347ab9afc322d653ce2e326ab0a4aeaa7d99067d1bf092",
+      "changelog": "Upstream release cairn-v142"
     },
     {
       "id": "mclite",
@@ -83,11 +83,11 @@
       "name": "Saitama",
       "category": "MeshCore",
       "description": "Standalone MeshCore messenger with keyboard UI. Built for the T-Deck Plus.",
-      "version": "1.6.6",
-      "size": 2729312,
-      "url": "https://github.com/868meshbot/Saitama/releases/download/v1.6.6/saitama-t-deck-plus-1.6.6.bin",
-      "sha256": "83f959ccf3f1cf97ec108650940eeb871d00c04237801797b62a85d17823d767",
-      "changelog": "Upstream release v1.6.6"
+      "version": "1.6.7",
+      "size": 2752272,
+      "url": "https://github.com/868meshbot/Saitama/releases/download/v1.6.7/saitama-t-deck-plus-1.6.7.bin",
+      "sha256": "8d6cf33a9d41cae3d4aa0aa3a2ad65d46655ef01dbd5f5f88733ba4d42068fa3",
+      "changelog": "Upstream release v1.6.7"
     },
     {
       "id": "sigurdos",
@@ -105,11 +105,11 @@
       "name": "Wadamesh",
       "category": "MeshCore",
       "description": "MeshCore messenger with touch UI, maps from SD card or WiFi, and Lua apps.",
-      "version": "beta_109",
-      "size": 3913664,
-      "url": "https://github.com/ALLFATHER-BV/wadamesh/releases/download/beta_109/wadamesh-tdeck.bin",
-      "sha256": "6d256395091ccdbac9f537c88df3117a2b65279bd5e6ec61dfdc3965eb3d0e3b",
-      "changelog": "Web console approved on the device, unread/unreplied chat filters, spell suggestions, exFAT SD cards, new Store apps."
+      "version": "beta_112",
+      "size": 3921488,
+      "url": "https://github.com/ALLFATHER-BV/wadamesh/releases/download/beta_112/wadamesh-tdeck.bin",
+      "sha256": "da61e059c798a408bb20b4a79c84265bab93ac8c6dd683a6d29df76079bc37d8",
+      "changelog": "Upstream release beta_112"
     },
     {
       "id": "meshtastic-mui",
