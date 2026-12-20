@@ -7,6 +7,11 @@ Firmware catalog for T-Boot, a launcher for the LilyGO T-Deck. T-Boot reads
 - The images themselves are attached to the [releases](../../releases) of this repository,
   one release per firmware version, or are loaded straight from the upstream project.
 
+The workflow `update.yml` looks for new upstream versions once a day. `sources.json` says where to look and which
+file to take. A new version is only taken if its image is intact, built for the ESP32-S3 and fits into a slot; it is
+not tested on a device. When adding a firmware, add a rule to `sources.json` too and test it with
+`scripts/update_catalog.py --verify`.
+
 T-Boot checks every download against the `sha256` in the catalog and discards it on mismatch.
 
 ## Licenses

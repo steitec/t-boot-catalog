@@ -1,0 +1,34 @@
+# Looks for new upstream versions once a day and writes them into catalog.json.
+name: Update catalog
+
+on:
+  schedule:
+    - cron: "23 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: update
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 scripts/test_update_catalog.py
+      - id: update
+        continue-on-error: true  # entries that worked are still committed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/update_catalog.py
+      - run: |
+          git push --dry-run  # fails early if push access is broken
+          git diff --quiet -- catalog.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898289+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update firmware versions" -- catalog.json
+          git push
+      - if: steps.update.outcome == 'failure'
+        run: echo "Some entries could not be checked, see the update step" && exit 1
