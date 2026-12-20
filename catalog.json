@@ -236,12 +236,12 @@
       "id": "t-router",
       "name": "t-router (WiFi Router)",
       "category": "Tools",
-      "description": "WiFi router: connects to a WiFi and opens its own for up to 8 devices. QR code, fixed IPs, port forwards, all set up on the T-Deck.",
-      "version": "0.1.0",
-      "size": 1203536,
-      "url": "https://github.com/steitec/t-router/releases/download/v0.1.0/t-router-v0.1.0-app.bin",
-      "sha256": "c2f9e43292ae301c32a7e73d840d523f8147f967afd067d40453c5acd514037d",
-      "changelog": "First version."
+      "description": "WiFi router with free VPN for public WiFi (no account), kill switch, QR code, fixed IPs and port forwards. All set up on the T-Deck.",
+      "version": "0.2.0",
+      "size": 1508560,
+      "url": "https://github.com/steitec/t-router/releases/download/v0.2.0/t-router-v0.2.0-app.bin",
+      "sha256": "009d933ff5ba62b8335d43109af1c5226577d31f79d6e3a3d7dd62593dd0c16a",
+      "changelog": "Free VPN with one click, kill switch, help with WiFi login pages, own WireGuard files."
     }
   ]
 }
