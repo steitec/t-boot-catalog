@@ -6,11 +6,11 @@
       "name": "MeshCom",
       "category": "Ham Radio",
       "description": "Text messages and positions over LoRa for radio amateurs. Needs a call sign and a 433 MHz T-Deck Plus.",
-      "version": "4.41a.12.20",
-      "size": 2548304,
-      "url": "https://github.com/icssw-org/MeshCom-Firmware/releases/download/v4.41a.12.20/t_deck_plus.bin",
-      "sha256": "75b41d1146c8d75069f99a6e9c1f5a6b42fcab9db7d08de1a79d3613afbfbdb1",
-      "changelog": "Upstream release v4.41a.12.20"
+      "version": "4.41a.12.24",
+      "size": 2548528,
+      "url": "https://github.com/icssw-org/MeshCom-Firmware/releases/download/v4.41a.12.24/t_deck_plus.bin",
+      "sha256": "e288e8badee13bf9265774db2115ddbd62296b22c28eecac6e5e63e00a7e4658",
+      "changelog": "Upstream release v4.41a.12.24"
     },
     {
       "id": "cairn",
@@ -116,22 +116,22 @@
       "name": "Meshtastic (MUI)",
       "category": "Meshtastic",
       "description": "Off-grid LoRa mesh messenger with touch UI.",
-      "version": "2.8.3",
-      "size": 4044064,
-      "url": "https://github.com/steitec/t-boot-catalog/releases/download/meshtastic-mui-2.8.3/firmware-t-deck-tft-2.8.3.65961e2.bin",
-      "sha256": "6c2bd340586c7dd75f86dc5ca63956457fecd8f154a589a2b593a5d5dce47415",
-      "changelog": "Upstream release v2.8.3.65961e2"
+      "version": "2.8.4",
+      "size": 4056768,
+      "url": "https://github.com/steitec/t-boot-catalog/releases/download/meshtastic-mui-2.8.4/firmware-t-deck-tft-2.8.4.24904d0.bin",
+      "sha256": "b84d6e73ff5bc9e385b16136928805c306586c9bb8e751106fc04c7934857c64",
+      "changelog": "Upstream release v2.8.4.24904d0"
     },
     {
       "id": "meshtastic-text",
       "name": "Meshtastic (text UI)",
       "category": "Meshtastic",
       "description": "Off-grid LoRa mesh messenger, classic text screens.",
-      "version": "2.8.3",
-      "size": 2433872,
-      "url": "https://github.com/steitec/t-boot-catalog/releases/download/meshtastic-text-2.8.3/firmware-t-deck-2.8.3.65961e2.bin",
-      "sha256": "d80b68f7569836d49e8887b911f443ef19c205f0f9e019b5d8bc53bada042e12",
-      "changelog": "Upstream release v2.8.3.65961e2"
+      "version": "2.8.4",
+      "size": 2446112,
+      "url": "https://github.com/steitec/t-boot-catalog/releases/download/meshtastic-text-2.8.4/firmware-t-deck-2.8.4.24904d0.bin",
+      "sha256": "958718cc64aa1f5fe1b45a26b55e3b249e725f5ce29bc5c83939b86af1694894",
+      "changelog": "Upstream release v2.8.4.24904d0"
     },
     {
       "id": "rnode",
