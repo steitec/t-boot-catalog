@@ -72,11 +72,11 @@
       "name": "MeshCoreTerm",
       "category": "MeshCore",
       "description": "Retro terminal-style MeshCore messenger with offline maps and a WebUI. Built for the T-Deck Plus.",
-      "version": "0.9.16",
-      "size": 3320320,
-      "url": "https://github.com/dabeani/meshcoreterm/releases/download/v0.9.16/firmware_tdeckplus_v0.9.16.bin",
-      "sha256": "3986329a52e696cc76e5f67da3e9aa987e5818a6e9ef4b5f1c1c5095c1051a88",
-      "changelog": "SD card check, one Save button per WebUI settings page, device names on the map."
+      "version": "0.9.17",
+      "size": 3629168,
+      "url": "https://github.com/dabeani/meshcoreterm/releases/download/v0.9.17/firmware_tdeckplus_v0.9.17.bin",
+      "sha256": "3d16f0bc9157d40c618377af6399a63c34cb83a22dcf5d0a2efa43efb582ba04",
+      "changelog": "Upstream release v0.9.17"
     },
     {
       "id": "saitama",
