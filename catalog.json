@@ -6,11 +6,11 @@
       "name": "MeshCom",
       "category": "Ham Radio",
       "description": "Text messages and positions over LoRa for radio amateurs. Needs a call sign and a 433 MHz T-Deck Plus.",
-      "version": "4.41a.12.24",
-      "size": 2548528,
-      "url": "https://github.com/icssw-org/MeshCom-Firmware/releases/download/v4.41a.12.24/t_deck_plus.bin",
-      "sha256": "e288e8badee13bf9265774db2115ddbd62296b22c28eecac6e5e63e00a7e4658",
-      "changelog": "Upstream release v4.41a.12.24"
+      "version": "4.42a",
+      "size": 2539904,
+      "url": "https://github.com/icssw-org/MeshCom-Firmware/releases/download/v4.42a/t_deck_plus.bin",
+      "sha256": "4476894c094cf1c3ddeb0497b17de3aaac1eb913075cc074271f15956780e001",
+      "changelog": "Upstream release v4.42a"
     },
     {
       "id": "cairn",
@@ -193,11 +193,11 @@
       "name": "Lilyshark",
       "category": "Tools",
       "description": "LoRa analyzer for Meshtastic, MeshCore and RNode traffic, with captures on the SD card (alpha). Starts with a US profile: choose yours first.",
-      "version": "0.1.0-alpha.7",
-      "size": 843072,
-      "url": "https://github.com/maxmoneycash/lilyshark/releases/download/v0.1.0-alpha.7/lilyshark-tdeck.bin",
-      "sha256": "19bf257d4e6bbe8b358654e2fb93448d3dc3a6ec86a7ba55867d155069a6ec1f",
-      "changelog": "Upstream release v0.1.0-alpha.7"
+      "version": "0.1.0-alpha.9",
+      "size": 1648160,
+      "url": "https://github.com/maxmoneycash/lilyshark/releases/download/v0.1.0-alpha.9/lilyshark-tdeck.bin",
+      "sha256": "6da7011ff1a174fb79b8486667c012f9a640b7976ff275c65e13ee86cfd48496",
+      "changelog": "Upstream release v0.1.0-alpha.9"
     },
     {
       "id": "t-64",
